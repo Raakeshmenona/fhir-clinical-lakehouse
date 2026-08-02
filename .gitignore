@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.fhir_state/
+data/sample/
+data/output/
+delta/
+*.parquet
+.env
+spark-warehouse/
